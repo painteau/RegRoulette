@@ -19,7 +19,7 @@
 
 # Script configuration
 $NumKeysToDelete = 10
-$SafetyMode = $true  # Safety mode disabled - DESTRUCTIVE MODE ENABLED!
+$SafetyMode = $true  # Safety mode enabled - DESTRUCTIVE MODE DISABLED!
 
 # Define registry paths to target - INCLUDES CRITICAL SYSTEM PATHS!
 # These paths can cause significant system damage when modified

@@ -1,64 +1,65 @@
 # RegRoulette
 
-A PowerShell script that randomly selects and deletes registry keys. **DESTRUCTIVE BY DESIGN.**
+A PowerShell script that randomly selects and simulates deletion of registry keys. **SAFETY MODE ENABLED.**
 
-## 💀 DESTRUCTIVE MODE ENABLED 💀
+## ✅ SAFETY MODE ENABLED ✅
 
-This script is **INTENTIONALLY DESTRUCTIVE** and WILL cause system instability or failure. It is designed to aggressively target and delete critical registry keys without confirmation or backups.
+This script runs in safety mode by default, which means it will NOT actually delete any registry keys. It is designed to demonstrate registry operations while protecting your system from damage.
 
 **This script will:**
-- Cause immediate and irreversible damage to your Windows installation
-- Target critical system registry paths
-- Execute without safety confirmations
-- Provide no recovery options
+- Simulate deletion of registry keys without making actual changes
+- Target registry paths in a controlled manner
+- Provide confirmation prompts before any operation
+- Include safety measures to protect your system
 
 ## Purpose
 
-This script was created to demonstrate the destructive potential of registry manipulation. It is specifically designed to cause system damage by targeting critical registry paths.
+This script was created to demonstrate registry operations in a safe manner. It is specifically designed to simulate registry key deletion without causing actual system damage.
 
 ## Features
 
-- Randomly selects registry keys from critical system locations
-- Designed for maximum destruction:
-  - No simulation mode - deletes immediately
-  - No confirmation prompts
-  - No registry key backups
-  - Targets critical system paths
+- Randomly selects registry keys from various system locations
+- Designed with safety in mind:
+  - Simulation mode - no actual deletions
+  - Multiple confirmation prompts
+  - Registry key backups
+  - Careful path targeting
 - Administrator privileges requirement
-- Detailed logging of destruction
+- Detailed logging of operations
 
 ## Usage
 
 1. Run PowerShell as Administrator
 2. Navigate to the script directory
-3. Execute the script to begin immediate destruction:
+3. Execute the script in safety mode:
 
 ```powershell
 .\RegRoulette.ps1
 ```
 
-4. No prompts - destruction begins immediately
+4. Follow the prompts and confirm actions when asked
 
-## No Safety Measures
+## Safety Measures
 
-The script runs in destructive mode (`$SafetyMode = $false`) by default, which means it will immediately delete registry keys without confirmation.
+The script runs in safety mode (`$SafetyMode = $true`) by default, which means it will only simulate deletion of registry keys without making actual changes.
 
-All safety features have been intentionally removed:  
-- No simulation mode
-- No confirmation prompts
-- No safety checks
-- No recovery options
+Safety features include:  
+- Simulation mode enabled by default
+- Multiple confirmation prompts
+- Safety checks before operations
+- Backup functionality
 
-## No Backups
+## Backups
 
-The script does not create any backups before deletion. All changes are permanent and irreversible.
+The script creates backups of registry keys before simulating deletion. This ensures that if you decide to run the script in non-simulation mode, you can still recover your registry keys.
 
 ## Customization
 
-You can modify the following variables in the script to increase destruction:
+You can modify the following variables in the script to adjust its behavior:
 
-- `$NumKeysToDelete`: Number of registry keys to delete (default: 10, increase for more damage)
-- `$SaferRegistryPaths`: Array of registry paths targeted for deletion (already includes critical system paths)
+- `$NumKeysToDelete`: Number of registry keys to select (default: 10)
+- `$SaferRegistryPaths`: Array of registry paths to target (includes various system paths)
+- `$SafetyMode`: Set to `$false` only if you want to actually delete keys (not recommended)
 
 ## License
 
